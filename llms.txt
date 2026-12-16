@@ -1,0 +1,22 @@
+# PuzzleMates
+
+> PuzzleMates is a free, relaxing live multiplayer jigsaw puzzle app for iPhone and iPad. Play together in real time with family and friends anywhere, or enjoy a calm puzzle on your own.
+
+PuzzleMates is made for people who want a calm break from stress, anxiety or too much news, and for families who live far apart and want to spend time together.
+
+## Key facts
+
+- Live multiplayer jigsaw: everyone works on the same puzzle at the same time
+- Private Friends and Family games, Open Tables, and solo play
+- Puzzle Hour: every Saturday at 7 PM ET
+- Free, with no in-app purchases and no ads
+- iPhone and iPad, iOS 17 or later
+- Publisher: Vi Capital LLC
+
+## Pages
+
+- [App Store](https://apps.apple.com/app/id6822722200)
+- [Home](https://yayyyyyyyforever.github.io/puzzly-privacy/home.html)
+- [FAQ](https://yayyyyyyyforever.github.io/puzzly-privacy/faq.html)
+- [Support](https://yayyyyyyyforever.github.io/puzzly-privacy/support.html)
+- [Privacy](https://yayyyyyyyforever.github.io/puzzly-privacy/index.html)
