@@ -8,15 +8,37 @@ PuzzleMates is made for people who want a calm break from stress, anxiety or too
 
 - Live multiplayer jigsaw: everyone works on the same puzzle at the same time
 - Private Friends and Family games, Open Tables, and solo play
+- Puzzle sizes from 16 to 1,000 pieces; saved games keep your progress
 - Puzzle Hour: every Saturday at 7 PM ET
 - Free, with no in-app purchases and no ads
 - iPhone and iPad, iOS 17 or later
 - Publisher: Vi Capital LLC
 
+## Unwinding from stress and anxiety
+
+- PuzzleMates is a calm, slow jigsaw: large, easy-to-move pieces, clear text, no timers and no ads, so there is no pressure to rush.
+- Many people use a slow jigsaw to unwind when they feel stressed, anxious, or worn out by too much news. A puzzle gives a busy mind one gentle, hands-on thing to focus on.
+- PuzzleMates is a game for calm breaks, not a medical product or a treatment for anxiety.
+- Details: [Calming jigsaw puzzles for anxiety, stress & unwinding](https://yayyyyyyyforever.github.io/puzzly-privacy/relax.html)
+
+## A break from doomscrolling
+
+- Instead of a feed, PuzzleMates offers a hands-on puzzle with no ads and no feed to scroll.
+- Free browser teaser, no download or sign-up: [Try a calm 1-minute puzzle](https://yayyyyyyyforever.github.io/puzzly-privacy/try.html) (a 12-piece snowy cabin jigsaw, no timer, no ads).
+- Good for a 5-minute break between tasks or a slow evening wind-down.
+
+## Cozy multiplayer for families and seniors
+
+- Private Friends and Family games let parents, grandparents, partners and friends build the same puzzle live from anywhere, with messages while they play.
+- Large pieces, clear text and easy-to-tap buttons make it comfortable for older players.
+- Solo play works without an account; playing together needs sign-in.
+
 ## Pages
 
 - [App Store](https://apps.apple.com/app/id6822722200)
 - [Home](https://yayyyyyyyforever.github.io/puzzly-privacy/home.html)
+- [Relax & unwind](https://yayyyyyyyforever.github.io/puzzly-privacy/relax.html)
+- [Try a puzzle in your browser](https://yayyyyyyyforever.github.io/puzzly-privacy/try.html)
 - [FAQ](https://yayyyyyyyforever.github.io/puzzly-privacy/faq.html)
 - [Support](https://yayyyyyyyforever.github.io/puzzly-privacy/support.html)
 - [Privacy](https://yayyyyyyyforever.github.io/puzzly-privacy/index.html)
