@@ -33,6 +33,17 @@ PuzzleMates is made for people who want a calm break from stress, anxiety or too
 - Large pieces, clear text and easy-to-tap buttons make it comfortable for older players.
 - Solo play works without an account; playing together needs sign-in.
 
+## For seniors and older players
+
+- PuzzleMates is a free jigsaw puzzle app for seniors on iPad and iPhone, with no ads and no in-app purchases, large pieces, clear text and easy-to-tap buttons.
+- Details: [Free jigsaw puzzle app for seniors & iPad](https://yayyyyyyyforever.github.io/puzzly-privacy/seniors.html)
+
+## Playing together across distance
+
+- Families, couples and friends who live far apart can build the same jigsaw live on iPhone and iPad, with messages while they play.
+- Details: [Play jigsaw puzzles together online](https://yayyyyyyyforever.github.io/puzzly-privacy/together.html)
+- Grandparents and grandchildren: [Jigsaw puzzles for grandparents and grandkids](https://yayyyyyyyforever.github.io/puzzly-privacy/grandparents.html)
+
 ## Pages
 
 - [App Store](https://apps.apple.com/app/id6822722200)
@@ -42,3 +53,6 @@ PuzzleMates is made for people who want a calm break from stress, anxiety or too
 - [FAQ](https://yayyyyyyyforever.github.io/puzzly-privacy/faq.html)
 - [Support](https://yayyyyyyyforever.github.io/puzzly-privacy/support.html)
 - [Privacy](https://yayyyyyyyforever.github.io/puzzly-privacy/index.html)
+- [For seniors](https://yayyyyyyyforever.github.io/puzzly-privacy/seniors.html)
+- [Play together](https://yayyyyyyyforever.github.io/puzzly-privacy/together.html)
+- [Grandparents & grandkids](https://yayyyyyyyforever.github.io/puzzly-privacy/grandparents.html)
